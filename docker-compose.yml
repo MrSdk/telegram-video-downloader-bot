@@ -1,0 +1,14 @@
+services:
+  bot:
+    build: .
+    container_name: tg-downloader-bot
+    restart: always          # kompyuter startup bo'lganda ham avtomatik ishga tushadi
+    env_file:
+      - .env
+    volumes:
+      - downloads:/downloads
+      # Instagram cookies (host'dagi ./cookies/ papkasi). Read-only.
+      - ./cookies:/app/cookies:ro
+
+volumes:
+  downloads:

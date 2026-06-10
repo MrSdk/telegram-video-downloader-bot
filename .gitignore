@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit (use .env.example as a template)
+.env
+
+# Instagram session cookies — contain your personal login session
+cookies/*
+!cookies/.gitkeep
+
+# Downloaded media / temp
+downloads/
+*.mp4
+*.mp3
+*.log
